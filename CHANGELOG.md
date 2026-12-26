@@ -1,5 +1,48 @@
 # Changelog
 
+## 0.29.4 (2026-12-26)
+
+[Compare the full difference.](https://github.com/callowayproject/wiki-toolkit/compare/0.29.3...0.29.4)
+
+### Other
+
+- Give the tests a read-only token. [b647523](https://github.com/callowayproject/wiki-toolkit/commit/b647523a3cd2c71c8274f6952ab3e635f88bd8ff)
+
+- Set up the shared GitHub workflows. [078f492](https://github.com/callowayproject/wiki-toolkit/commit/078f4929a17c9153dc97cf41edb14beb4f4bef5f)
+
+- Bump github/codeql-action in the github-actions group. [1b8a8ca](https://github.com/callowayproject/wiki-toolkit/commit/1b8a8caf5f7930e1c5b5fe36dd57aa0732af5f7c)
+
+  Bumps the github-actions group with 1 update: [github/codeql-action](https://github.com/github/codeql-action).
+
+  Updates `github/codeql-action` from 4.37.6 to 4.37.7
+
+  - [Release notes](https://github.com/github/codeql-action/releases)
+  - [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/github/codeql-action/compare/v4.37.6...v4.37.7)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: github/codeql-action
+  dependency-version: 4.37.7
+  dependency-type: direct:production
+  update-type: version-update:semver-patch
+  dependency-group: github-actions
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+### Updates
+
+- Update documentation URLs, dependencies, and pre-commit hooks. [cd3b2e6](https://github.com/callowayproject/wiki-toolkit/commit/cd3b2e6b95c6cdf52e179aaf6cecb5736f4dbac4)
+
+  Aligns with the updated project structure:
+
+  - Fixes broken and incorrect documentation URLs.
+  - Updates `ruff` and `rumdl` to the latest versions in `.pre-commit-config.yaml`.
+  - Adds `lychee` link checker to pre-commit.
+  - Small formatting adjustments in `CODING_STANDARDS.md`.
+
+  Fixes #82
+
 ## 0.29.3 (2026-08-16)
 
 [Compare the full difference.](https://github.com/callowayproject/wiki-toolkit/compare/0.29.2...0.29.3)
